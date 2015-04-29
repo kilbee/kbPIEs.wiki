@@ -7,7 +7,7 @@
 
 ***
 ### Configure your PIE order:
-![](https://kilbeeu.files.wordpress.com/2015/04/info3.jpg)
+![](https://kilbeeu.files.wordpress.com/2015/04/info31.jpg)
 
 ***
 ### Customized PIE:
@@ -19,5 +19,5 @@
 
 ***
 ### Save User Settings as Default:
-![](https://kilbeeu.files.wordpress.com/2015/04/info5.jpg)
+![](https://kilbeeu.files.wordpress.com/2015/04/info51.jpg)
 ***
