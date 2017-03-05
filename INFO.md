@@ -1,1 +1,1 @@
-[Click anything for youtube video instruction](https://www.youtube.com/watch?v=6xRGPVV5CH4)
+[youtube video](https://www.youtube.com/watch?v=6xRGPVV5CH4)
